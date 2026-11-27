@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "title": "DJI service suspension: December 31, 2026",
+  "publisher": "Reboot Hub",
+  "observed_on_hkt": "2026-11-28",
+  "canonical_url": "https://reboot-hub.github.io/reboot-hub-drone-wiki/dji-service-suspension-december-31-2026/",
+  "event_status_at_observation": "announced",
+  "source": {
+    "publisher": "DJI",
+    "title": "Notice of Suspension of Service and Support for Old Product Series",
+    "matching_views": [
+      {
+        "market_selector": "US",
+        "url": "https://support.dji.com/help/content?customId=01700007185&documentType=&lang=en&paperDocType=ARTICLE&re=US&spaceId=17"
+      },
+      {
+        "market_selector": "GB",
+        "url": "https://support.dji.com/help/content?customId=01700007185&documentType=&lang=en&paperDocType=ARTICLE&re=GB&spaceId=17"
+      },
+      {
+        "market_selector": "HK",
+        "url": "https://support.dji.com/help/content?customId=01700007185&documentType=&lang=en&paperDocType=ARTICLE&re=HK&spaceId=17"
+      }
+    ]
+  },
+  "service_suspension_date": "2026-12-31",
+  "scope": [
+    "product inquiries",
+    "technical support",
+    "product maintenance"
+  ],
+  "products": [
+    {
+      "name": "RoboMaster S1",
+      "production_suspension_month": "2023-06",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "RoboMaster EP",
+      "production_suspension_month": "2022-10",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "RoboMaster EP Core",
+      "production_suspension_month": "2022-10",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "Phantom 4 Multispectral",
+      "production_suspension_month": "2022-09",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "Phantom 4 RTK",
+      "production_suspension_month": "2023-01",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "Phantom 4 RTK SE",
+      "production_suspension_month": "2023-01",
+      "service_suspension_date": "2026-12-31"
+    },
+    {
+      "name": "Mavic 2 Enterprise Advanced",
+      "production_suspension_month": "2022-12",
+      "service_suspension_date": "2026-12-31"
+    }
+  ],
+  "interpretation": "The notice gives the stated DJI service scope. Confirm the actual service path for a serial number and destination with the provider.",
+  "related_reference": "https://reboot-hub.com/blogs/support-learning/enterprise-drone-fleet-procurement-guide"
+}
