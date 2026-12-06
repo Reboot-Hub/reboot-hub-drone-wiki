@@ -1,0 +1,147 @@
+{
+  "name": "Reboot Hub Pre-Owned Drone Grading Standard",
+  "version": "1.1",
+  "reviewed": "2026-11",
+  "canonicalUrl": "https://reboot-hub.com/pages/drone-grading-standard",
+  "doi": null,
+  "doiUrl": null,
+  "license": "CC BY 4.0",
+  "publisher": "Reboot Hub",
+  "scope": {
+    "appliesTo": "Condition labels used for Reboot Hub pre-owned drone listings",
+    "doesNotRepresent": [
+      "an industry-wide certification",
+      "a manufacturer grading standard",
+      "a substitute for the exact-unit listing",
+      "a flight authorization or airworthiness determination"
+    ],
+    "separateDisclosures": [
+      "battery condition",
+      "controller condition",
+      "accessory condition",
+      "activation status",
+      "account binding",
+      "regional compatibility",
+      "warranty terms",
+      "manufacturer service eligibility"
+    ]
+  },
+  "grades": [
+    {
+      "id": "A_PLUS_FLAWLESS",
+      "displayLabel": "A+ / Flawless Pre-Owned",
+      "qualifyingEvidence": [
+        "The full 40-point functional inspection is completed before grading",
+        "No visible cosmetic marks under the defined inspection conditions",
+        "No observed crack, chip, deformation, exposed cable, binding mechanism or other material physical defect",
+        "Core functional checks completed without an unresolved warning",
+        "Exact-unit photographs support the stated condition",
+        "No DJI official repair or service record, checked by serial number"
+      ],
+      "requiredSeparateDisclosures": [
+        "activation status",
+        "battery and controller condition",
+        "included accessories",
+        "warranty terms",
+        "service eligibility"
+      ],
+      "djiServiceRecord": {
+        "allowed": false,
+        "verification": "Checked by serial number for every unit before listing"
+      }
+    },
+    {
+      "id": "A_PRISTINE_PRE_OWNED",
+      "displayLabel": "A / Pristine Pre-Owned",
+      "qualifyingEvidence": [
+        "The full 40-point functional inspection is completed before grading",
+        "Only light cosmetic wear is present and visible in the exact-unit listing",
+        "No observed crack, chip, structural deformation or hidden cosmetic restoration is represented as original condition",
+        "Core functional checks completed without an unresolved warning",
+        "Original or unmodified condition is stated only when available evidence supports it"
+      ],
+      "requiredSeparateDisclosures": [
+        "known repair or replacement history",
+        "uncertainty about originality",
+        "battery and controller condition",
+        "included accessories",
+        "warranty terms",
+        "service eligibility"
+      ],
+      "djiServiceRecord": {
+        "allowed": true,
+        "meaning": "Usually maintenance or calibration carried out by DJI, such as a gimbal recalibration; it does not mean the drone is faulty"
+      }
+    }
+  ],
+  "evidenceDomains": [
+    {
+      "id": 1,
+      "name": "Identity and listing match",
+      "record": "Model, configuration, internal unit identifier, exact-unit photographs and bundle contents",
+      "boundary": "Sensitive identifiers remain internal or redacted"
+    },
+    {
+      "id": 2,
+      "name": "Cosmetic condition",
+      "record": "Airframe, arms, landing surfaces, camera housing, gimbal area, fasteners, ports, controller and accessories under consistent lighting",
+      "boundary": "Photographs disclose wear that could affect a reasonable buyer's decision"
+    },
+    {
+      "id": 3,
+      "name": "Structure and propulsion",
+      "record": "Cracks, chips, deformation, looseness, impact marks, abnormal movement, propellers and visible safety concerns",
+      "boundary": "A cosmetic grade cannot override a structural or flight-safety concern"
+    },
+    {
+      "id": 4,
+      "name": "Battery and power",
+      "record": "Battery identity and accessible health, cycle, warning, swelling, terminal, charging or power-on evidence",
+      "boundary": "Cycle count alone is not proof of health and batteries are disclosed separately"
+    },
+    {
+      "id": 5,
+      "name": "Imaging and gimbal",
+      "record": "Camera output, image stability, gimbal startup and movement, lens and sensor-window condition",
+      "boundary": "Calibration does not conceal binding, deformation, abnormal noise or warnings"
+    },
+    {
+      "id": 6,
+      "name": "Control, communication, sensors and software",
+      "record": "Controller pairing, startup behavior, exact app or sensor warnings, firmware state and account-binding observations",
+      "boundary": "Available checks vary by model, controller, app, firmware and region"
+    }
+  ],
+  "decisionRules": [
+    "Safety and function take precedence over appearance",
+    "The exact-unit listing controls",
+    "Unknown is not the same as passed",
+    "Originality claims require evidence",
+    "Bundle components remain separate disclosures",
+    "Warranty and service eligibility remain separate",
+    "A DJI official service record excludes A+ / Flawless but on its own does not exclude A / Pristine Pre-Owned",
+    "Material changes require reassessment"
+  ],
+  "limitations": [
+    "A non-invasive inspection cannot prove the absence of every latent or intermittent fault",
+    "A clean exterior cannot prove a unit has never been opened, exposed to liquid, overheated, crashed or repaired when records are unavailable",
+    "Battery cycle count, voltage or app status alone does not guarantee future battery performance",
+    "Firmware, app menus, service eligibility, account binding and regional compatibility can change after publication",
+    "The grade applies only to the recorded assessment state and exact bundle described in the listing"
+  ],
+  "independenceStatement": "Reboot Hub is an independent repair and resale business. It is not affiliated with, authorized by, endorsed by or sponsored by DJI.",
+  "citation": "Reboot Hub. Reboot Hub Pre-Owned Drone Grading Standard. Version 1.1, clarified November 2026. DOI assigned on Zenodo deposit",
+  "released": "2026-12",
+  "previousVersion": {
+    "version": "1.0",
+    "doi": "10.5281/zenodo.21401164",
+    "doiUrl": "https://doi.org/10.5281/zenodo.21401164"
+  },
+  "gradeCount": 2,
+  "inspectionBeforeGrading": "Full 40-point functional inspection for every activated pre-owned drone",
+  "changesFromPreviousVersion": [
+    "Added the DJI official service record criterion",
+    "Stated the full 40-point functional inspection before grading",
+    "Confirmed two grades only"
+  ]
+}
